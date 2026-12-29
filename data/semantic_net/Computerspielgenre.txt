@@ -1,0 +1,193 @@
+-Actionspiel
+	-Fighting Game
+		-Beat ’em up
+			-Side-Scrolling Beat ’em up
+		-Hack & Slay
+	-Battle Royale
+	-Shooter
+		-Ego-Shooter
+			-Massively Multiplayer Online First-Person Shooter
+		-Third-Person-Shooter
+		-Taktik-Shooter
+		-Shoot ’em up
+		-Danmaku
+		-Lightgun-Shooter
+		-Helden-Shooter
+		-Arcade-Shooter
+		-Arena-Shooter
+	-Geschicklichkeitsspiel
+		-Ragdoll-Spiel
+	-Maze
+	-Plattformspiele:
+		-Jump ’n’ Run
+		-Plattform-Shooter
+		-Auto-Runner
+		-Side-Scroller
+		-Metroidvania
+	-Stealth-Computerspiel
+
+-Abenteuerspiel
+	-Action-Adventure
+		-Survival-Horror
+	-Adventure
+		-Textadventure
+		-Point-and-Click-Adventure
+		-Interaktiver Film
+		-Japanisches Adventure (JRPG)
+			-Ren’ai-Adventure
+				-Otome Game
+				-Bishōjo Game
+				-Erogē
+			-Digital Novel
+				-Visual Novel
+				-Sound Novel
+				-Kinetic Novel
+		-Escape Game
+	-Interaktiver Film
+	-Survival-Spiel
+	-Rogue-like
+
+-Rollenspiel
+	-MMORPG
+	-Multi User Dungeon
+	-Strategie-Rollenspiel
+	-Dungeon Crawler
+	-Action-Rollenspiel (ARPG)
+
+-Strategiespiele
+	-Aufbau-Strategiespiel
+	-Echtzeit-Strategiespiel
+		-Multiplayer Online Battle Arena
+		-Tower Defense
+		-Echtzeit-Taktikspiel
+	-Rundenbasiertes Strategiespiel
+		-Auto-Battler
+		-Rundenbasiertes Taktikspiel
+	-Wirtschaftssimulation
+	-Globalstrategiespiel
+	-Artillery-Spiel
+
+-Simulationen
+	-Fahrzeugsimulation
+		-Flugsimulation
+		-Schiffsimulation
+		-Fahrsimulator
+		-U-Boot-Simulation
+		-Zugsimulation
+		-Weltraum-Flugsimulation
+	-(siehe auch: Kategorie:Weltraumsimulator)
+	-Göttersimulation
+	-Lebenssimulation
+		-Ren’ai-Simulation, Liebessimulation, Dating Sim
+	-Militärsimulation
+		-Kriegsspiele
+		-Marinesimulation
+		-Panzersimulation
+		-Mechsimulation
+	-Rennsimulation, Autosimulation
+	-Wirtschaftssimulation
+		-Eisenbahnspiel
+			-Zugsimulation
+		-Konstruktions- und Mangementsimulation
+			-Städtebausimulation
+			-Verkehrsmanagementspiel
+	-Sportsimulation:
+		-Fußballsimulation
+		-Rennspiel
+			-Rennsimulation
+			-Fun-Racer
+			-Vehicular-combat
+			-Rallye
+			-Stunt-Racer
+		-Olympiade-Spiele
+		-Flipper
+	-Tiersimulation
+	-Berufssimulation
+		-Detektivspiel
+		-Arztsimulation
+		-Kochsimulation
+	-Konfliktsimulation
+	-Physiksimulation
+
+-Sonstige:
+	-Denk- und Gedächtnisspiel
+		-Gehirntraining
+		-Puzzle
+		-Rätselspiel
+		-Wimmelspiel
+	-Lernspiel
+		-Quiz
+		-Programmierspiel
+		-Mathematisches Spiel
+		-Serious Game
+	-Musikspiel
+		-Singspiel bzw. Karaoke
+		-virtuelles Musikinstrument
+		-Rhythmusspiel
+	-Partyspiel
+	-Interactive Fiction
+	-Sandbox-Game
+	-Indie-Spiel
+	-Erotikspiel
+		-Erogē
+	-Retrospiel und Arcade-Spiel
+	-Exergame
+		-Tanzspiel
+	-Audiospiel
+	-Game with a purpose
+	-Serious Game
+		-Kunstspiel
+		-Newsgame
+		-Exergame
+		-Werbespiel
+		-Lernspiel
+	-Casual Game
+	-Clicker Game
+	-Werbespiel
+	-Kartenspiel
+		-Sammelkartenspiel
+	-Brettspiel
+	-Glücksspiel und Casinospiel
+	-Einzelspieler-Spiel
+	-Mehrspieler-Spiel
+		-Splitscreen-Spiel
+		-Hot-Seat-Spiel
+		-Koop-Spiel
+		-Onlinespiel
+			-Browserspiel
+				-Social Network Game
+				-Foren-Rollenspiel
+				-Chatspiel
+				-Livestream-Spiel
+			-Play-by-E-Mail
+			-Service-Spiel
+			-Massively Multiplayer Online Game
+	-Augmented-Reality-Spiel
+		-Alternate Reality Game
+		-Location-based Game
+	-Virtual-Reality-Spiel
+	-Toys-to-life
+	-Fantasy Sport
+	-Isekai
+	-Minispiel
+	-Fun-Game/ Comedy-Spiel
+	-Non-Game
+	-Gacha-Game
+	-Mal- und Zeichnenspiel
+	-Achievement-Spiel
+	-Klon
+	-Vaporware
+	-E-Sport-Spiel
+	-Fangame
+	-Downloadable Content/ Computerspiel-Erweiterung
+	-Free-to-play-Spiel
+	-Open-Source-Spiel
+	-Demo-Spiel
+	-Homebrew-Spiel
+	-Early-Access-Spiel
+	-Mod
+	-Spielesammlung
+	-Handyspiel
+	-nach Demografie (z. B. Kinderspiel, Familienspiel, Mädchenspiel etc.).
+	In Japan analog zu Anime- und Manga-Genres.
+	-Editoren als Spielgenre: Karteneditor und Charaktereditor
